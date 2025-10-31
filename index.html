@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Divisas</title>
+</head>
+<body>
+    <h1>Conversor de Divisas</h1>
+    <div>
+        <label for="monto">Monto en PEN (Soles): </label>
+        <input type="number" id="monto" placeholder="Ejem: 100">
+    </div>
+    <div>
+        <label for="moneda">Convertir a:</label>
+        <select id="moneda">
+            <option value="USD">Dólar (USD)</option>
+            <option value="EUR">Euro (EUR)</option>
+        </select>
+        <hr>
+    </div>
+    <button id="convertir-btn">Convertir</button>
+    <h2>Historial de conversiones</h2>
+    <button id="limpiar-btn">Limpiar Historial</button>
+    <table border="1" style="width: 100%; margin-top: 10px;">
+        <thead>
+            <tr>
+                <th>Fecha</th>
+                <th>Monto (PEN)</th>
+                <th>Moneda</th>
+                <th>Resultado</th>
+            </tr>
+        </thead>
+        <tbody id="historialTabla"></tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>
